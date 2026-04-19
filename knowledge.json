@@ -1,0 +1,88 @@
+{
+  "symptoms": [
+    { "id": 1, "name": "Lesu dan tidak bergairah" },
+    { "id": 2, "name": "Tidak selera makan" },
+    { "id": 3, "name": "Mual dan sering muntah (lebih dari 1 kali)" },
+    { "id": 4, "name": "Pusing" },
+    { "id": 5, "name": "Pingsan" },
+    { "id": 6, "name": "Suhu badan tinggi" },
+    { "id": 7, "name": "Luka di bagian tertentu" },
+    { "id": 8, "name": "Batuk" },
+    { "id": 9, "name": "Pilek" },
+    { "id": 10, "name": "Nyeri tenggorokan" },
+    { "id": 11, "name": "Sesak napas" },
+    { "id": 12, "name": "Nyeri dada" },
+    { "id": 13, "name": "Tekanan darah tinggi" },
+    { "id": 14, "name": "Sering haus" },
+    { "id": 15, "name": "Sering buang air kecil" },
+    { "id": 16, "name": "Berat badan menurun" },
+    { "id": 17, "name": "Ruam kemerahan pada kulit" },
+    { "id": 18, "name": "Gatal pada kulit" },
+    { "id": 19, "name": "Nyeri sendi" },
+    { "id": 20, "name": "Keringat malam" },
+    { "id": 21, "name": "Luka lama sembuh" },
+    { "id": 22, "name": "Riwayat alergi" },
+    { "id": 23, "name": "Sakit kepala berat" },
+    { "id": 24, "name": "Nyeri otot" }
+  ],
+  "infectiousDiseases": [
+    {
+      "id": 1,
+      "name": "Influenza",
+      "required": [6, 8, 9],
+      "optional": [10, 1, 4, 24],
+      "minRequiredMatch": 2
+    },
+    {
+      "id": 2,
+      "name": "Tuberkulosis paru",
+      "required": [8, 6, 20],
+      "optional": [2, 16, 12, 1],
+      "minRequiredMatch": 2
+    },
+    {
+      "id": 3,
+      "name": "Demam berdarah dengue",
+      "required": [6, 23, 19],
+      "optional": [24, 3, 2, 1],
+      "minRequiredMatch": 2
+    },
+    {
+      "id": 4,
+      "name": "Dermatitis infeksi bakteri",
+      "required": [7, 17],
+      "optional": [6, 18, 1],
+      "minRequiredMatch": 2
+    }
+  ],
+  "nonInfectiousDiseases": [
+    {
+      "id": 5,
+      "name": "Hipertensi",
+      "required": [13, 23],
+      "optional": [4, 12, 5],
+      "minRequiredMatch": 1
+    },
+    {
+      "id": 6,
+      "name": "Diabetes melitus tipe 2",
+      "required": [14, 15],
+      "optional": [16, 21, 2, 1],
+      "minRequiredMatch": 2
+    },
+    {
+      "id": 7,
+      "name": "Asma",
+      "required": [11, 8],
+      "optional": [12, 22, 4],
+      "minRequiredMatch": 1
+    },
+    {
+      "id": 8,
+      "name": "Dermatitis alergi",
+      "required": [17, 18],
+      "optional": [22, 7, 1],
+      "minRequiredMatch": 2
+    }
+  ]
+}
